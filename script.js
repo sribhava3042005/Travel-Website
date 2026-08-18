@@ -61,7 +61,7 @@ navigationLinks.forEach((link) => {
 // Scroll Animation
 
 const animatedElements = document.querySelectorAll(
-    ".section-heading, .destination-card, .package-card, .feature-card, .gallery-item, .testimonial-card"
+    ".section-heading, .destination-card, .adventure-card, .package-card, .feature-card, .gallery-item, .testimonial-card"
 );
 
 const observer = new IntersectionObserver(
@@ -135,3 +135,16 @@ const statsSection = document.querySelector(".stats");
 if (statsSection) {
     statsObserver.observe(statsSection);
 }
+// Fixed Navbar Scroll Effect
+
+const header = document.querySelector("header");
+
+window.addEventListener("scroll", () => {
+
+    if (window.scrollY > 50) {
+        header.classList.add("scrolled");
+    } else {
+        header.classList.remove("scrolled");
+    }
+
+});
